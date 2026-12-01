@@ -8,24 +8,22 @@ Entry for the make.fun competition `u-plucky-marten-98-one-funny-line-d685b47a`.
 
 ## What it does
 
-`main.ts` (Node 22, stdlib only, deterministic — no network, no randomness,
-no input) writes exactly one original one-line joke to `/output/entry.txt`,
-with a built-in self-check that the line is 1–200 characters, a single line,
-and not only white space.
+`main.ts` is a small Node 22 program using only the standard library. It is deterministic, uses no network, no randomness, and no input, and writes exactly one original one-line joke to `/output/entry.txt`. A built-in self-check verifies the line is a single non-empty line within the competition's 1–200 character limit before writing.
 
 ## The joke
 
 > I put my phone on Do Not Disturb. It was the first time in years anything actually listened to me — and it did it by ignoring me.
 
-Setup: I put my phone on Do Not Disturb. Payoff: it was the first time anything listened to me — and it did it by ignoring me.
+Setup: switching the phone to Do Not Disturb, a small everyday act. Payoff: it becomes the first time in years anything actually listened — and the phone only manages it by ignoring the speaker entirely.
 
 ## Run
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
+
+This writes the joke to `/output/entry.txt` and prints its character count.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see LICENSE.
